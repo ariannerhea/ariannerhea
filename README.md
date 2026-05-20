@@ -1,4 +1,7 @@
-### I'm a healthcare informatics and data analytics professional with special interests in outcomes improvement and public health research. This hub is a personal collection of data projects that interest me. 
+<h1 align="center" style="color:#4493F8; font-family:Inter, sans-serif;">Welcome!</h1>
+
+### I'm a healthcare informatics and data analytics professional with special interests in outcomes improvement and public health research. This hub is a personal collection of data projects that interest me.
+
 <div align="center">
     <p>Visitor count</p>
     <img src="https://komarev.com/ghpvc/?username=ariannerhea&color=blue">
