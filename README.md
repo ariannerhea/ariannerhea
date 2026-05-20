@@ -1,4 +1,4 @@
-## I'm a healthcare informatics and data analytics professional with special interests in public health research. This hub is a personal collection of data projects that interest me. 
+# I'm a healthcare informatics and data analytics professional with special interests in public health research. This hub is a personal collection of data projects that interest me. 
 <div align="center">
     <p>Visitor count</p>
     <img src="https://komarev.com/ghpvc/?username=ariannerhea&color=blue">
