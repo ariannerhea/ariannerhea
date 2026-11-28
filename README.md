@@ -48,7 +48,21 @@ I'm a healthcare informatics and data analytics professional with special intere
 
 **Domains:** HEDIS & Star ratings · ACO care gap closure · risk scoring · sepsis & heart failure outcomes · referral leakage · clinical research operations
 
-## Selected work
+## Featured project
+
+### [Factors affecting sleep quality: NHANES 2017–18](https://github.com/ariannerhea/NHANES_Sleep_Quality)
+<img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"> <img src="https://img.shields.io/badge/Survey%20statistics-555555?style=flat-square" alt="Survey statistics"> <img src="https://img.shields.io/badge/Public%20health-2E7D32?style=flat-square" alt="Public health">
+
+An example analysis asking whether diet quality, BMI, physical activity, blood pressure or alcohol use is associated with daytime sleepiness, using a nationally representative sample of 4,104 U.S. adults from the CDC's National Health and Nutrition Examination Survey.
+
+- Joined USDA dietary data to calculate Healthy Eating Index (HEI-2020) scores.
+- Fit survey-weighted ordinal logistic regression that accounts for NHANES strata, sampling units and dietary weights.
+- Adjusted for multiple comparisons (Holm, Benjamini-Hochberg) and ran robustness checks, spline tests for nonlinearity, and exploratory effect modification by sex and age.
+- Produced publication-style tables and figures, including a forest plot and spline plots.
+
+*Work in progress; not peer-reviewed.*
+
+## Selected professional projects
 
 **Chartis**
 - Standardized a data platform in Snowflake through subject-matter-specific data marts and semantic layers, supporting custom client engagements and internal market intelligence agent development.
