@@ -5,11 +5,9 @@ I'm a healthcare informatics and data analytics professional with special intere
 </p>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ariannerhea/ariannerhea/main/hesperus.jpg" alt="Hesperus Mountain in Colorado's La Plata range" width="720">
-  <br><br>
-  <a href="https://www.linkedin.com/in/arianne-rhea-48742824" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=ariannerhea&color=blue" alt="Visitor count">
+    <p>Visitor count</p>
+    <img src="https://komarev.com/ghpvc/?username=ariannerhea&color=blue">
+    <img src="https://github.com/ariannerhea/ariannerhea/blob/main/hesperus.jpg" alt="Hesperus Mountain in Colorado's La Plata range">
 </div>
 
 <hr>
@@ -78,3 +76,21 @@ I'm a healthcare informatics and data analytics professional with special intere
 - Led Lean Six Sigma scheduling and billing improvements in a multi-site clinical research unit, accounting for **$335,000** in undocumented program income and an **88% reduction** in process time.
 - Created an institution-wide participant registry for all research studies, reducing recruitment loss to follow-up from **60% to 30%**.
 - Provided statistical support for research publications on econometrics, chronic alcohol abuse, and program evaluation.
+
+## Education
+
+- **Graduate Certificate, Applied Biostatistics** · University of Colorado School of Public Health · Denver, CO · *Expected 2027*
+- **MPH, Epidemiology** · University of Texas Health Science Center · Dallas/Houston, TX · 2012
+- **BSA, Animal Science & French** · University of Georgia · Athens, GA · 2010
+
+## Certifications
+
+- **Microsoft Certified: Power BI Data Analyst Associate** · Microsoft · 2026
+- **[Certified Professional in Healthcare Quality (CPHQ)](https://www.credly.com/badges/1a7212f8-ad7c-4b5d-a3fd-bbf72922831d/public_url)** · National Association for Healthcare Quality (NAHQ) · 2022
+- **Certified Six Sigma Green Belt (CSSGB)** · American Society for Quality (ASQ) · 2014
+
+## Publications & presentations
+
+- **Rhea, A.E.**, Xu, W., & Gu, J. (2014). [The Research Launchpad: Measuring the Efficiency and Effectiveness of CTSA Resource and Service Provision](https://pmc.ncbi.nlm.nih.gov/articles/PMC4213206/). *Clinical and Translational Science*, 7(5), 355–357.
+- Mills, B.A., Caetano, R., & **Rhea, A.E.** (2013). [Factor Structure of the Clinical Research Appraisal Inventory (CRAI)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4383464/). *Evaluation & the Health Professions*, 37(1), 71–82.
+- **Rhea, A.E.** (2013, September 26). *Improving Business Operations in the Clinical and Translational Research Center* [Presentation]. UT System Clinical Safety and Effectiveness Conference, San Antonio, TX.
