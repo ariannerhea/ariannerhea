@@ -36,11 +36,11 @@ I'm a healthcare informatics and data analytics professional with special intere
 
 **Languages & analysis:** SQL · R · Python · SAS · Stata · Alteryx · Excel
 
-**Data platforms & engineering:** Databricks · Snowflake · dbt · Azure Cloud · ETL · Data Engineering
+**Data platforms & engineering:** Databricks · Snowflake · dbt · Azure Cloud · ETL 
 
-**BI & visualization:** Power BI · Tableau · QlikView · Business Intelligence
+**BI & visualization:** Power BI · Tableau · QlikView · Streamlit · React
 
-**Development & documentation:** Git · Azure DevOps · Visual Studio · Windsurf · Quarto · Markdown · Visio · Lucidchart · SharePoint
+**Development & documentation:** Git · Azure DevOps · Visual Studio · Windsurf · Quarto · Visio · Lucidchart · SharePoint
 
 **AI:** LLMs · Generative AI
 
@@ -50,7 +50,7 @@ I'm a healthcare informatics and data analytics professional with special intere
 
 **Strategy & improvement:** Quality Improvement · Performance Improvement · Lean Six Sigma · Strategic Planning · Program Management · Project Management
 
-**Domains:** HEDIS & Star ratings · ACO care gap closure · risk scoring · sepsis & heart failure outcomes · referral leakage · clinical research operations
+**Domains:** clinical outcomes · patient safety · perioperative operations · value-based care · care management · HEDIS & Star ratings · ACO care gap closure · claims data and payer scorecards · health econometrics · risk scoring · surgical site infections · sepsis & heart failure outcomes · referral leakage · clinical research operations
 
 ## Featured project
 
