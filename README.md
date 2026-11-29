@@ -1,14 +1,18 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ariannerhea/ariannerhea/main/hesperus.jpg" alt="Hesperus Mountain in Colorado's La Plata range" width="100%">
+</p>
+
 <h1 align="center">Welcome!</h1>
 
 <p align="center">
 I'm a healthcare informatics and data analytics professional with special interests in <b>outcomes improvement</b> and <b>public health research</b>. This hub is a personal collection of projects that interest me.
 </p>
 
-<div align="center">
-    <p>Visitor count</p>
-    <img src="https://komarev.com/ghpvc/?username=ariannerhea&color=blue">
-    <img src="https://github.com/ariannerhea/ariannerhea/blob/main/hesperus.jpg" alt="Hesperus Mountain in Colorado's La Plata range">
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/arianne-rhea-48742824" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <br><br>
+  <img src="https://komarev.com/ghpvc/?username=ariannerhea&color=blue" alt="Visitor count">
+</p>
 
 <hr>
 
