@@ -57,7 +57,7 @@ I'm a healthcare informatics and data analytics professional with special intere
 ### [Factors affecting sleep quality: NHANES 2017–18](https://github.com/ariannerhea/NHANES_Sleep_Quality)
 <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"> <img src="https://img.shields.io/badge/Survey%20statistics-555555?style=flat-square" alt="Survey statistics"> <img src="https://img.shields.io/badge/Public%20health-2E7D32?style=flat-square" alt="Public health">
 
-An example analysis asking whether diet quality, BMI, physical activity, blood pressure or alcohol use is associated with daytime sleepiness, using a nationally representative sample of 4,104 U.S. adults from the CDC's National Health and Nutrition Examination Survey.
+An example analysis evaluating whether diet quality, BMI, physical activity, blood pressure or alcohol use is associated with daytime sleepiness, using a nationally representative sample of 4,104 U.S. adults from the CDC's National Health and Nutrition Examination Survey.
 
 - Joined USDA dietary data to calculate Healthy Eating Index (HEI-2020) scores.
 - Fit survey-weighted ordinal logistic regression that accounts for NHANES strata, sampling units and dietary weights.
