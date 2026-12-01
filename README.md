@@ -69,7 +69,7 @@ An example analysis evaluating whether diet quality, BMI, physical activity, blo
 ## Selected professional projects
 
 **Chartis**
-- Standardized a data platform in Snowflake through subject-matter-specific data marts and semantic layers, supporting custom client engagements and internal market intelligence agent development.
+- Standardizing a data & analytics platform in Snowflake through subject-matter-specific data marts and semantic layers, supporting custom client engagements, quick and repeatable access to foundational metrics, and internal AI agent development.
 
 **Health Catalyst**
 - Defined the methodology for standardizing internal tools, integrated with Databricks, Power BI and Tableau, covering statistical process control, time series analysis, target setting, causal inference, survival analysis, double machine learning, and predictive model migration from R to Python.
