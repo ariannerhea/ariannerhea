@@ -52,7 +52,7 @@ I'm a healthcare informatics and data analytics professional with special intere
 
 **Domains:** clinical outcomes · patient safety · perioperative operations · value-based care · care management · HEDIS & Star ratings · ACO care gap closure · claims data and payer scorecards · health econometrics · risk scoring · surgical site infections · sepsis & heart failure outcomes · referral leakage · clinical research operations
 
-## Featured project
+## Featured projects
 
 ### [Factors affecting sleep quality: NHANES 2017–18](https://github.com/ariannerhea/NHANES_Sleep_Quality)
 <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"> <img src="https://img.shields.io/badge/Survey%20statistics-555555?style=flat-square" alt="Survey statistics"> <img src="https://img.shields.io/badge/Public%20health-2E7D32?style=flat-square" alt="Public health">
@@ -66,10 +66,22 @@ An example analysis evaluating whether diet quality, BMI, physical activity, blo
 
 *Work in progress; not peer-reviewed.*
 
+### [Lifestyle programs and daytime sleepiness: propensity score matching](https://github.com/ariannerhea/Sleep_Quality_Propensity_Score_Matching)
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Causal%20inference-555555?style=flat-square" alt="Causal inference"> <img src="https://img.shields.io/badge/Synthetic%20data-6A1B9A?style=flat-square" alt="Synthetic data">
+
+A follow-on to the NHANES analysis that estimates whether diet, physical activity, alcohol reduction or weight-loss programs reduce excessive daytime sleepiness, using a simulated cohort of 5,000 sleep-clinic patients.
+
+- Built a synthetic data generator with known treatment effects, confounding by age, sex, BMI and income-poverty ratio, and built-in effect modifiers, so estimates could be validated against the true effects.
+- Compared four propensity score models (main-effects logistic, interaction-screened logistic, lasso, gradient boosting) on post-match covariate balance, including squared and interaction terms.
+- Estimated each program's effect among participants with 1:1 caliper matching, doubly robust adjustment and ATT-weighting sensitivity analyses. All four programs reduced excessive sleepiness, and the weight-loss program had the largest effect (−21 percentage points).
+- Tested effect modification with Holm correction. The analysis recovered two of the four built-in modifiers: larger weight-loss benefit at BMI ≥ 30 and larger diet benefit at low income.
+
+*Work in progress; synthetic data, not peer-reviewed.*
+
 ## Selected professional projects
 
 **Chartis**
-- Standardizing a data & analytics platform in Snowflake through subject-matter-specific data marts and semantic layers, supporting custom client engagements, quick and repeatable access to foundational metrics, and internal AI agent development.
+- Standardizing data & analytics platform in Snowflake through subject-matter-specific data marts and semantic layers, supporting custom client engagements, quick and repeatable access to foundational metrics, and internal AI agent development.
 
 **Health Catalyst**
 - Defined the methodology for standardizing internal tools, integrated with Databricks, Power BI and Tableau, covering statistical process control, time series analysis, target setting, causal inference, survival analysis, double machine learning, and predictive model migration from R to Python.
