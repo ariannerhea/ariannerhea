@@ -1,11 +1,11 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ariannerhea/ariannerhea/main/hesperus.jpg" alt="Hesperus Mountain in Colorado's La Plata range" width="100%">
-</p>
-
 <h1 align="center">Welcome!</h1>
 
 <p align="center">
 I'm a healthcare informatics and data analytics professional with special interests in <b>outcomes improvement</b> and <b>public health research</b>. This hub is a personal collection of projects that interest me.
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ariannerhea/ariannerhea/main/hesperus_banner.jpg" alt="Hesperus Mountain in Colorado's La Plata range" width="100%">
 </p>
 
 <p align="center">
