@@ -75,6 +75,9 @@ A follow-on to the NHANES analysis that estimates whether diet, physical activit
 *Work in progress; synthetic data, not peer-reviewed.*
 
 ### [Sleep Clinic Patient Cohort Tracker](https://github.com/ariannerhea/Sleep_Quality_Patient_Tracker)
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sleepqualityresearchpatienttrackerexampledb.streamlit.app/)
+
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"> <img src="https://img.shields.io/badge/Synthetic%20data-6A1B9A?style=flat-square" alt="Synthetic data">
 
 An interactive Streamlit dashboard that monitors enrollment and follow-up in the simulated sleep-clinic cohort from the propensity score matching project, by lifestyle program.
@@ -83,8 +86,6 @@ An interactive Streamlit dashboard that monitors enrollment and follow-up in the
 - Heat map of patients still without a follow-up visit by months since enrollment, separating pending visits from patients lost to follow-up.
 - Compares median age, sex breakdown and median baseline values (sleepiness, BMI, income-poverty ratio, diet quality, physical activity, alcohol use) across programs.
 - Program-filtered histograms of each baseline measure with the median marked, plus a downloadable program summary.
-
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sleepqualityresearchpatienttrackerexampledb.streamlit.app/)
 
 *Synthetic data, not real patients.*
 
