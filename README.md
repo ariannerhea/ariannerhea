@@ -48,7 +48,7 @@
 
 **Domains:** clinical outcomes · patient safety · perioperative operations · value-based care · care management · HEDIS & Star ratings · care gap closure · claims data and payer scorecards · health econometrics · risk scoring · surgical site infections · sepsis & heart failure outcomes · referral leakage · clinical research operations
 
-## Featured projects
+## Featured projects (contain sample code using generated or publicly available data)
 
 ### [Factors affecting sleep quality: NHANES 2017–18](https://github.com/ariannerhea/NHANES_Sleep_Quality)
 <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"> <img src="https://img.shields.io/badge/Survey%20statistics-555555?style=flat-square" alt="Survey statistics"> <img src="https://img.shields.io/badge/Public%20health-2E7D32?style=flat-square" alt="Public health">
