@@ -25,26 +25,28 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square" alt="Power BI">
   <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/Quarto-39729E?style=flat-square&logo=quarto&logoColor=white" alt="Quarto">
 </p>
 
 **Languages & analysis:** SQL · R · Python · SAS · Stata · Alteryx · Excel
 
-**Data platforms & engineering:** Databricks · Snowflake · dbt · Azure Cloud · ETL 
+**Data platforms & engineering:** Databricks · Snowflake · dbt · Azure Cloud · SSMS/SSRS · ETL 
 
 **BI & visualization:** Power BI · Tableau · QlikView · Streamlit · React
 
-**Development & documentation:** Git · Azure DevOps · Visual Studio · Windsurf · Quarto · Visio · Lucidchart · SharePoint
+**Development & documentation:** Git · Azure DevOps · Jira · Confluence · Visual Studio · Windsurf · Quarto · Visio · Lucidchart · SharePoint
 
 **AI:** LLMs · Generative AI
 
-**Statistics & data science:** Statistics · Data Science · Predictive Modeling · Statistical Process Control (SPC) · Time Series Outlier Detection (TSOD) · Time Series Analysis · Target Setting · Causal Inference · Propensity Scoring · Double Machine Learning · Survival Analysis · Classification Analysis · Cluster Analysis · Feature Selection · Dimension Reduction · Tree-Based Methods · Vector Analysis · Non-linear Models · Regression · Forest Plots · Sample Selection · Subset Analysis
+**Statistics & data science:** Statistics · Data Science · Predictive Modeling · Statistical Process Control (SPC) · Time Series Outlier Detection (TSOD) · Time Series Analysis · Target Setting · Causal Inference · Propensity Scoring · Survival Analysis · Classification Analysis · Cluster Analysis · Feature Selection · Dimension Reduction · Tree-Based Methods · Vector Analysis · Non-linear Models · Regression · Forest Plots · Sample Selection · Subset Analysis
 
 **Research & public health:** Public Health · Epidemiology · Research Design · Survey Design · Program Evaluation · IRB · Grant Writing · HIPAA · EMR
 
 **Strategy & improvement:** Quality Improvement · Performance Improvement · Lean Six Sigma · Strategic Planning · Program Management · Project Management
 
-**Domains:** clinical outcomes · patient safety · perioperative operations · value-based care · care management · HEDIS & Star ratings · ACO care gap closure · claims data and payer scorecards · health econometrics · risk scoring · surgical site infections · sepsis & heart failure outcomes · referral leakage · clinical research operations
+**Domains:** clinical outcomes · patient safety · perioperative operations · value-based care · care management · HEDIS & Star ratings · care gap closure · claims data and payer scorecards · health econometrics · risk scoring · surgical site infections · sepsis & heart failure outcomes · referral leakage · clinical research operations
 
 ## Featured projects
 
